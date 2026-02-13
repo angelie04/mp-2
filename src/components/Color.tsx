@@ -13,7 +13,7 @@ const ColorCard = styled.div<{ hex: string }>`
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 3%;
+    padding: 5%;
     width: 40%;
     border-radius: 10px;
     background-color: ${(props) => props.hex};
